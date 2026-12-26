@@ -1,5 +1,6 @@
 # SolarTech – Solar Energy Business Website
 
+![SolarTech Website Preview](solartech-preview.png)
 A modern, responsive business website concept for a solar energy company.
 
 ## Live Demo
